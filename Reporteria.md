@@ -1,5 +1,3 @@
-## Reportería
-
 La librería implementa ReportViewer en marco de trabajo MVC 5 en adelante.
 
 Para utilizar la herramienta, se muestra a continuación código fuente de ejemplo.
