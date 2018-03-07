@@ -1,4 +1,4 @@
-Welcome to the HelperMaster.NET wiki!
+Bienvenido a la wiki HelperMaster.NET!
 
 Contenidos.
 
