@@ -2,4 +2,5 @@ Welcome to the HelperMaster.NET wiki!
 
 Contenidos.
 
-- Reportería
+- [Reportería](https://github.com/calaluis/HelperMaster.NET/wiki/Reporteria)
+- 
