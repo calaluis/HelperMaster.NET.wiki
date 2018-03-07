@@ -1,6 +1,6 @@
 Test
 
-`
+
         /// <summary>
         /// Obtiene o establece el numero de filas obtenidas desde la BD.
         /// </summary>
@@ -10,4 +10,3 @@ Test
             set { NroFilas = value; }
         }
         private int NroFilasPorPagina; // Numero de filas por pagina.
-`
